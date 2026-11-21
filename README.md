@@ -1,34 +1,40 @@
-# Hi, I'm Mimoh Shukla 
-Full Stack developer 
+# Hi, I'm Mimoh Shukla
 
-I build production web applications and backend systems with **TypeScript, Node.js, React/Next.js, PostgreSQL, Redis and AWS**, with AI features built into the product rather than added on top.
+**Full Stack Engineer** · Founding engineer at Taurgo (UK PropTech) · Working remotely from India
 
-## What I do
+I build production web applications and backend systems with **TypeScript, Node.js, React/Next.js, PostgreSQL, Redis and AWS**, and integrate third-party and LLM APIs where the product needs them.
 
-I work at **Taurgo**, a UK-based AI PropTech startup, where I:
+## What I do at Taurgo
+
+- Own features end to end, from design and development to deployment and production support
+- Built an image-analysis pipeline with Gemini/OpenAI APIs to detect defects from inspection photos
+- Automated PDF survey generation with Puppeteer, cutting manual reporting effort by 70%
+- Cut database load by 40% with PostgreSQL query optimization and Redis caching
+- Migrated the backend to AWS EC2 with Docker, sustaining 99.9% uptime
 
 ## Tech stack
 
 | Area | Tools |
 |---|---|
 | Languages | TypeScript, JavaScript |
-| Frontend | React, Next.js, Vite, Tailwind CSS |
-| Backend | Node.js, Express.js, REST APIs, WebSockets, JWT, RBAC, TOTP 2FA |
-| Databases | PostgreSQL, Supabase Postgres, MongoDB, Redis, Prisma, BullMQ |
-| Cloud & DevOps | AWS EC2, Docker, Nginx, PM2, GitHub Actions, CI/CD |
-| AI Integrations | Gemini, OpenAI and Claude APIs, RAG, Function Calling |
-| Tools | Git, GitHub, Linux, Playwright, Stripe |
+| Frontend | React, Next.js, Tailwind CSS |
+| Backend | Node.js, Express.js, REST APIs, WebSockets, Socket.io, JWT/OAuth 2.0, RBAC |
+| Databases | PostgreSQL, MongoDB, Redis, Prisma, Supabase |
+| Cloud & DevOps | AWS EC2, Docker, Nginx, GitHub Actions (CI/CD), Vercel |
+| AI | Gemini, OpenAI and Claude APIs |
+| Tools | Git, GitHub, Claude Code, Puppeteer, Stripe, Cashfree |
 
-## Featured projects
+## Projects
 
-**[JestBest](https://github.com/whomimohshukla/JestBest)**: an AI QA SaaS that generates browser tests, runs them with Playwright and files defects to GitHub/Jira. It has a 110-endpoint API, multi-tenant RBAC, 2FA, BullMQ queues, a 39-model Prisma schema and 208 automated tests.
+**BookMyBus** · [GitHub](https://github.com/whomimohshukla/Book-My-Bus) · [Live](https://book-my-bus-nine.vercel.app)
+A bus ticket booking platform with interactive seat selection, real-time availability, REST API contracts and MongoDB data models.
 
-**[ClaimWise UK](https://github.com/whomimohshukla/ClaimWise-UK)**: an AI-powered tool for finding unclaimed UK benefits and bill savings, with secure authentication, rate-limited APIs and PDF parsing, deployed on AWS EC2 behind Nginx.
+**ClaimWise UK** · [GitHub](https://github.com/whomimohshukla/ClaimWise-UK) · [Live](https://claimwise-six.vercel.app)
+A full-stack SaaS platform that checks 40+ UK benefits, with an Express API, JWT refresh-token rotation, Google OAuth, Redis caching and PDF bill parsing.
 
-**[BookMyBus](https://github.com/whomimohshukla/Book-My-Bus)**: a real-time bus ticketing platform with WebSocket seat locking, GPS tracking and payments, containerized with Docker.
+**QuickFixo** · [Live](https://quickfixo.vercel.app)
+A hyperlocal home-services platform built with Next.js, Node.js, Express, PostgreSQL and Redis.
+
 ## Get in touch
 
-- Portfolio: [mimohshukla.vercel.app](https://mimohshukla.vercel.app)
-- LinkedIn: [linkedin.com/in/mimohshukla00](https://www.linkedin.com/in/mimohshukla00/)
-- Email: [mimohshukla0001@gmail.com](mailto:mimohshukla0001@gmail.com)
-
+[Portfolio](https://mimohshukla.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mimohshukla00/) · [Email](mailto:mimohshukla0001@gmail.com)
